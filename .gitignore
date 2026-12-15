@@ -1,0 +1,72 @@
+# Betriebssystem und temporäre Editor-Dateien
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Lokale IDE-Einstellungen, gemeinsame Erweiterungsempfehlungen bleiben sichtbar
+.idea/
+**/.vscode/*
+!**/.vscode/extensions.json
+
+# Lokale Umgebungsvariablen und Schlüssel
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Installierte Pakete und lokale Paketmanager-Caches
+# package.json und Lockdateien wie package-lock.json gehören ins Repository.
+node_modules/
+.npm/
+.pnpm-store/
+**/.yarn/cache/
+**/.yarn/unplugged/
+**/.yarn/install-state.gz
+**/.yarn/build-state.yml
+.pnp.*
+
+# Vite, Parcel und generierte Build-Dateien
+.vite/
+.vite-temp/
+.parcel-cache/
+dist/
+dist-ssr/
+build/
+out/
+
+# TypeScript, React Router und Next.js
+*.tsbuildinfo
+.react-router/
+.next/
+next-env.d.ts
+.turbo/
+
+# Testberichte, Abdeckung und lokale Playwright-Sitzungen
+coverage/
+.nyc_output/
+.vitest/
+test-results/
+playwright-report/
+blob-report/
+**/playwright/.cache/
+**/playwright/.auth/
+
+# Lokale Werkzeuge und Protokolle
+.eslintcache
+.vercel/
+.netlify/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
