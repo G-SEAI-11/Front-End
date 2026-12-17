@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Landscape workshop (demo)</title>
+  </head>
+  <body>
+    <h1>Landscape workshop (demo)</h1>
+    <p>
+      Practice painting a landscape inspired by
+      <a href="index.html">Bob Ross</a>.
+    </p>
+    <p>This is a sample form. Use fictional details only.</p>
+    <form action="/registrations" method="post">
+      <fieldset>
+        <legend>Workshop registration</legend>
+        <p>
+          <label for="guest-name">Name</label>
+          <input
+            id="guest-name"
+            name="guestName"
+            type="text"
+            autocomplete="name"
+            required
+          />
+        </p>
+        <p>
+          <label for="guest-email">Email</label>
+          <input
+            id="guest-email"
+            name="guestEmail"
+            type="email"
+            autocomplete="email"
+            required
+          />
+        </p>
+        <p>
+          <label for="subject">What would you like to paint?</label>
+          <select id="subject" name="subject" required>
+            <!-- Die Aufforderung hat einen leeren Wert und zählt noch nicht als Auswahl. -->
+            <option value="">Choose a subject</option>
+            <option value="mountains">Snowy mountains</option>
+            <option value="forest">Evergreen forest</option>
+          </select>
+        </p>
+      </fieldset>
+      <!-- for und id verbinden das Label mit dem Feld. name benennt den übertragenen Wert. -->
+      <label for="painting-goal">What would you like to learn?</label>
+      <textarea id="painting-goal" name="paintingGoal" required></textarea>
+      <button type="submit">Sign up (demo)</button>
+    </form>
+    <h2>What to bring</h2>
+    <iframe
+      src="materials.html"
+      title="Painting kit checklist"
+      width="300"
+      height="200"
+    ></iframe>
+  </body>
+</html>
