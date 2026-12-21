@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 32 32">
+  <title>Error</title>
+  <circle cx="17" cy="17" r="15" fill="#888" />
+  <circle cx="15" cy="15" r="14.5" fill="#ed3022" stroke="#82150b" />
+  <path d="M8 8L22 22M22 8L8 22" stroke="white" stroke-width="4" />
+</svg>

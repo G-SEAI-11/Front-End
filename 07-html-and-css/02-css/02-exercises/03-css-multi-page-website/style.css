@@ -1,0 +1,89 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background-color: #fffaf0;
+  color: #243447;
+}
+
+.navigation,
+.page-content {
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.navigation {
+  padding: 1rem 0;
+  border-bottom: 2px solid #8a5700;
+}
+
+.navigation ul {
+  list-style: none;
+}
+
+.navigation li {
+  display: inline-block;
+  margin-right: 1rem;
+}
+
+a {
+  color: #754c24;
+}
+
+h1,
+h2,
+p {
+  margin: 1rem 0;
+}
+
+.photo img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.contact-details ul {
+  padding-left: 1.5rem;
+}
+
+.contact-form {
+  max-width: 32rem;
+}
+
+.contact-form p {
+  margin-bottom: 1rem;
+}
+
+.contact-form label {
+  display: block;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+  border: 2px solid #475569;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  font: inherit;
+  color: white;
+  background-color: #243447;
+  border: 2px solid #243447;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1864ab;
+  outline-offset: 3px;
+}
