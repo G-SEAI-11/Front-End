@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coding School Application</title>
+  </head>
+  <body>
+    <main>
+      <h1>Apply to a bootcamp</h1>
+      <form action="/applications" method="post">
+        <fieldset>
+          <legend>Your application</legend>
+          <p>
+            <label for="name">Full name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+          </p>
+          <p>
+            <label for="phone">Phone</label>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              autocomplete="tel"
+              required
+            />
+          </p>
+          <p>
+            <label for="password">Password</label>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              autocomplete="new-password"
+              required
+            />
+          </p>
+          <p>
+            <label for="bootcamp">Bootcamp</label>
+            <select id="bootcamp" name="bootcamp" required>
+              <!-- Ein leerer Wert erzwingt bei required eine bewusste Auswahl. -->
+              <option value="">Choose a bootcamp</option>
+              <option value="software-engineering">Software Engineering</option>
+              <option value="data-science">Data Science</option>
+            </select>
+          </p>
+          <button type="submit">Apply</button>
+        </fieldset>
+      </form>
+    </main>
+  </body>
+</html>

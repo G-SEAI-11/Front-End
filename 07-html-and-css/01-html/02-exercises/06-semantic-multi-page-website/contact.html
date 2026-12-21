@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Corner Coffee</title>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Contact us</h1>
+      <div>
+        <ul>
+          <li><a href="mailto:coffee@example.com">coffee@example.com</a></li>
+          <li><a href="tel:+12025550142">+1 202 555 0142</a></li>
+        </ul>
+        <p>This is a fictional shop; no real visits or messages are handled.</p>
+      </div>
+      <div>
+        <img
+          src="https://images.pexels.com/photos/6202131/pexels-photo-6202131.jpeg?w=600"
+          alt="Wooden tables outside a café with arched windows. Photo by 飞 谢."
+          width="600"
+          height="400"
+        />
+      </div>
+      <h2>Send feedback</h2>
+      <form action="/messages" method="post">
+        <p>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </p>
+        <p>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </p>
+        <p>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </p>
+        <button type="submit">Send message</button>
+      </form>
+    </main>
+  </body>
+</html>
