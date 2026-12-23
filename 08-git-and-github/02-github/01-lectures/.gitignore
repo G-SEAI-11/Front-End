@@ -1,0 +1,4 @@
+# The macOS Finder stores folder views and icon positions in .DS_Store (Desktop Services Store).
+.DS_Store
+.env
+drafts/
